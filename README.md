@@ -501,6 +501,9 @@ This repository contains a regularly updated paper list for **Speculative Decodi
 - **DIVERSED: Relaxed Speculative Decoding via Dynamic Ensemble Verification**  
   *Ziyi Wang, Siva Rajesh Kasa, Ankith M S, Santhosh Kumar Kasa, Jiaru Zou, Sumit Negi, Ruqi Zhang, Nan Jiang, Qifan Song*. [[pdf](https://arxiv.org/abs/2604.07622)], [[code](https://github.com/comeusr/diversed)], [[homepage](https://kasakh.github.io/relaxed-spec-decoding/)], 2026.04. ![](https://img.shields.io/badge/AISTATS2026-orange) ![](https://img.shields.io/badge/Verification:_dynamic_ensemble-lightgray) ![](https://img.shields.io/badge/DIVERSED-blue)
 
+- **Native Draft Architectures for Speculative Decoding in the Coding Era**  
+  *Haoyang Su, Weiran Huang*. [[pdf](https://arxiv.org/pdf/2612.05048)], [[homepage](https://hoyant-su.github.io/Spancast/)], [[code](https://github.com/Hoyant-Su/Spancast)], [[models](https://huggingface.co/Hoyant-Su/Spancast)], 2026.12. ![](https://img.shields.io/badge/Arxiv-orange) ![](https://img.shields.io/badge/Drafter:_non--Transformer-green) ![](https://img.shields.io/badge/Spancast-blue)
+
 ### Multi-Token Prediction
 
 - **Better & Faster Large Language Models via Multi-token Prediction**  
